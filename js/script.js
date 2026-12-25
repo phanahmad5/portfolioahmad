@@ -140,8 +140,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
             statNumbers.forEach(stat => {
                 const targetText = stat.innerText.trim();
-                const numericValue = parseInt(targetText.replace(/\D/g, ""), 10);
-                const suffix = targetText.replace(/[0-9]/g, "");
+                const match = targetText.match(/^(\d+)(.*)$/);
+                if (!match) return;
+
+                const numericValue = parseInt(match[1], 10);
+                const suffix = match[2];
 
                 if (isNaN(numericValue)) return;
 
