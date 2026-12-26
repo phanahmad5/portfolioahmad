@@ -19,8 +19,8 @@
     --text-muted: #737373;
 
     /* Accent Colors (Warm Gold) */
-    --accent: #F5B700;
-    --accent-hover: #E0A800;
+    --accent: #00bcf5;
+    --accent-hover: #0086e0;
     --accent-soft: rgba(245, 183, 0, 0.1);
     --accent-border: rgba(245, 183, 0, 0.4);
 
@@ -417,10 +417,13 @@ button {
 }
 
 @keyframes pulseRing {
-    0%, 100% {
+
+    0%,
+    100% {
         transform: scale(1);
         opacity: 0.45;
     }
+
     50% {
         transform: scale(1.7);
         opacity: 0;
@@ -684,16 +687,45 @@ button {
 }
 
 /* Icon Colors */
-.text-orange { color: #FB923C; }
-.text-blue { color: #60A5FA; }
-.text-yellow { color: #FACC15; }
-.text-cyan { color: #22D3EE; }
-.text-teal { color: #2DD4BF; }
-.text-purple { color: #C084FC; }
-.text-indigo { color: #818CF8; }
-.text-green { color: #34D399; }
-.text-gold { color: var(--accent); }
-.text-light { color: var(--text-primary); }
+.text-orange {
+    color: #FB923C;
+}
+
+.text-blue {
+    color: #60A5FA;
+}
+
+.text-yellow {
+    color: #FACC15;
+}
+
+.text-cyan {
+    color: #22D3EE;
+}
+
+.text-teal {
+    color: #2DD4BF;
+}
+
+.text-purple {
+    color: #C084FC;
+}
+
+.text-indigo {
+    color: #818CF8;
+}
+
+.text-green {
+    color: #34D399;
+}
+
+.text-gold {
+    color: var(--accent);
+}
+
+.text-light {
+    color: var(--text-primary);
+}
 
 /* ===================================================
    9. PROJECTS SECTION & CAROUSEL
@@ -901,8 +933,13 @@ button {
     transform: translateY(-50%) scale(1.06);
 }
 
-.carousel-nav-btn.prev { left: -18px; }
-.carousel-nav-btn.next { right: -18px; }
+.carousel-nav-btn.prev {
+    left: -18px;
+}
+
+.carousel-nav-btn.next {
+    right: -18px;
+}
 
 .carousel-dots {
     display: flex;
@@ -1390,8 +1427,13 @@ textarea.form-control {
         min-width: calc((100% - 20px) / 2);
     }
 
-    .carousel-nav-btn.prev { left: -12px; }
-    .carousel-nav-btn.next { right: -12px; }
+    .carousel-nav-btn.prev {
+        left: -12px;
+    }
+
+    .carousel-nav-btn.next {
+        right: -12px;
+    }
 
     .contact-grid {
         grid-template-columns: 1fr;
@@ -1486,8 +1528,13 @@ textarea.form-control {
         transform: scale(1.05);
     }
 
-    .carousel-nav-btn.prev { left: calc(50% - 58px); }
-    .carousel-nav-btn.next { right: calc(50% - 58px); }
+    .carousel-nav-btn.prev {
+        left: calc(50% - 58px);
+    }
+
+    .carousel-nav-btn.next {
+        right: calc(50% - 58px);
+    }
 
     .carousel-dots {
         margin-top: 12px;
